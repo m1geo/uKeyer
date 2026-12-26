@@ -20,7 +20,7 @@ Hardware design: George Smart, M1GEO. Revision A-01.
 
 | Pin | Signal | Description |
 |-----|--------|-------------|
-| 1 | +BATT | Supply input to the regulator |
+| 1 | +SUPP | Supply input to the regulator |
 | 2 | TONOUT | Sidetone from PB1 via 100 Ω / 10 nF RF filter, 3.3 V square wave |
 | 3 | KEYOUT | Key output, open drain, pulls to ground |
 | 4 | DIT | Dit paddle input (parallel with J1) |
@@ -28,6 +28,8 @@ Hardware design: George Smart, M1GEO. Revision A-01.
 | 6 | GND | Ground |
 
 ### J1: KEY (3.5 mm TRS)
+
+This can be left off if integrating inside a radio.
 
 | Contact | Signal |
 |---------|--------|
@@ -124,13 +126,13 @@ For in-circuit programming, use a 3.3 V programmer and disconnect the radio and 
 | C1, C2, C3, C7 | 4 | 1 µF | 0603 | C15849 |
 | C4, C5, C6, C8 | 4 | 10 nF | 0402 | C15195 |
 | SW1, SW2 | 2 | Push button | JMEconn 2x3x0.65 | C54864131 |
-| J1 | 1 | PJ-320B-SMT 3.5 mm jack | SMT | C2884998 |
+| J1 | 1* | PJ-320B-SMT 3.5 mm jack | SMT | C2884998 |
 | J2 | 1 | 1x6 pin header | 2.54 mm | not specified |
 
 H1 is an M3 mounting hole connected to ground.
 
+(*) J1 may be DNF if mounting inside an existing radio.
+
 ## Licence
 
 YACK firmware is released under the GNU GPL, version 3 or later.
-
-Hardware licence: *to be decided*.
